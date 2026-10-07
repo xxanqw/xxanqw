@@ -9,6 +9,6 @@ just some guy making software which used by himself and can be used by someone e
 checkout [Pinchana🐈](https://pinchana.cc/)(WIP) the social media downloader similar to Cobalt in some ways but with working yt  
 also checkout the source of it at [org link click me](https://github.com/Pinchana/)
 
-you can reachout to me ONLY via [contact@xxanqw.pp.ua](mailto:contact@xxanqw.pp.ua) (or Pinchana orgs email showed on its page)
+you can reachout to me ONLY via [contact@xxanqw.pp.ua](mailto:contact@xxanqw.me) (or Pinchana orgs email showed on its page)
 
 and do not forget about pinned repos 👇🏻👇🏻👇🏻
